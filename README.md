@@ -7,7 +7,9 @@ Practice project on simulated data: 6,963 tickets from January to November 2026.
 ![SLA Overview page](docs/sla-overview.png)
 
 **Report file:** [Ops_Support_SLA.pbix](Ops_Support_SLA.pbix). Open it in Power BI Desktop (free). There is no online
-version; a [PDF export](Ops_Support_SLA.pdf) shows all three pages.
+version; a [PDF export](Ops_Support_SLA.pdf) shows all three pages. The file opens with the data already loaded. To
+refresh it, set the `DataFolder` parameter (Transform data, Manage Parameters) to the folder holding the four CSV
+files from [data/](data/).
 
 | Tickets | Resolution SLA met | Response SLA met | Median time to resolve | Still open |
 |---|---|---|---|---|
@@ -36,10 +38,11 @@ where training, self-service or a fix at the source would help most.
    targets with RELATED, and flag whether each target was met. Measures give the SLA rates, median and average
    resolve time, reopen rate and L1 resolution rate.
 4. **Built three pages.**
-   - **SLA Overview:** headline cards, resolution SLA by month against an 85% target line, and tickets opened vs
-     resolved each month.
-   - **Drivers:** a heat map of SLA by application and priority, tickets by category, how long tickets take, and
-     satisfaction by team.
+   - **SLA Overview:** headline cards, resolution SLA by month against an 85% line, and tickets opened vs
+     resolved each month. The 85% line is an illustrative benchmark typed into the chart, not a contracted target;
+     the targets the SLA rates are measured against are the per-priority hours in sla_targets.csv.
+   - **Drivers:** a heat map of SLA by application and priority, resolution SLA by support level, tickets by
+     category, how long tickets take, and satisfaction by team.
    - **Application detail:** a drill-through page. Right-click any application to see its analysts, its open
      tickets, its categories and its resolve times.
 
