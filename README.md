@@ -50,7 +50,7 @@ where training, self-service or a fix at the source would help most.
 | Finding | Evidence |
 |---|---|
 | Responding is fast; finishing is where the desk slips | 93.8% of tickets got a first response on time, but 81.9% of resolved tickets met the resolution target |
-| June was the worst month by far | Resolution SLA fell to 69.9% (81% to 86% in every other month). 442 tickets arrived from 15 to 26 June, mostly application errors (117), batch job failures (110) and data feed delays (91). Reopens rose to 5.9% (4.6% in other months) and satisfaction dropped for all three teams |
+| June was the worst month by far | Resolution SLA fell to 69.9% (81% to 86% in every other month). 442 tickets arrived from 15 to 26 June, mostly application errors (117), batch job failures (110) and data feed delays (91). Reopens were 5.9% in June, against 4.6% across the other ten months combined, though February was as high at 6.0%. Satisfaction dropped for all three teams |
 | P2 is the weak spot, not P1 | P2 (high) met its target 67.5% of the time, against 78.6% for P1, 80.4% for P3 and 86.5% for P4 |
 | Escalated tickets miss the target most | Tickets resolved at L1 met it 95.0% of the time, at L2 72.8%, at L3 42.2% |
 | One in five tickets is a how-to question | 1,363 of 6,963 (19.6%), the largest category |
@@ -87,8 +87,9 @@ checked every headline number against the source data.
 - **Model:** date table (DAX CALENDAR with ADDCOLUMNS), 5 relationships, one of them inactive (role-playing date).
 - **Calculated columns (7):** Resolve Hours, Response Hours, Resolve Target, Response Target, Resolve SLA Met,
   Response SLA Met, Age Band.
-- **Measures:** Tickets, Resolved Tickets, Open Tickets, Resolution SLA %, Response SLA %, Avg Resolve Hours, Median
-  Resolve Hours, Reopen Rate, L1 Resolution Rate, Avg CSAT, Resolved (by resolved date), Analyst Rank.
+- **Measures (13):** Tickets, Resolved Tickets, Open Tickets, Resolution SLA %, Response SLA %, Avg Resolve Hours,
+  Median Resolve Hours, Reopen Rate, L1 Resolution Rate, Avg CSAT, Resolved (by resolved date), Analyst Rank, and
+  Tickets (card), a display measure that formats the ticket count for the card.
 - **Report features:** constant target line, conditional-format heat map, drill-through with a back button.
 
 Two examples:
